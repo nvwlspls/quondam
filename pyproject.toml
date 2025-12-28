@@ -1,0 +1,19 @@
+[project]
+name = "quondam"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Wayne", email = "mremeat@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "textual>=6.11.0",
+]
+
+[project.scripts]
+quondam = "quondam.main:main"
+
+[build-system]
+requires = ["uv_build>=0.9.17,<0.10.0"]
+build-backend = "uv_build"
